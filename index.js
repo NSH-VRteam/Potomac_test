@@ -22,7 +22,7 @@
   var data = window.APP_DATA;
 
   // Cache buster for tile assets
-  var cacheBuster = 'v=250929-1846';
+  var cacheBuster = 'v=250929-1938';
 
   // Grab elements from DOM.
   var panoElement = document.querySelector('#pano');

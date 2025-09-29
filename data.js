@@ -345,7 +345,7 @@ var APP_DATA = {
           "yaw": -3.1408490839127623,
           "pitch": 0.4172034589093414,
           "rotation": 0,
-          "target": "17-main-entrance---m---1f"
+          "target": "16-living-room---m---1f"
         },
         {
           "yaw": -2.406584339917968,
@@ -1289,25 +1289,25 @@ var APP_DATA = {
           "yaw": 0.03512873174157605,
           "pitch": 0.9232923525405834,
           "rotation": 0,
-          "target": "29-hallway---1---2f"
+          "target": "57-hallway---1---2f"
         },
         {
           "yaw": 1.5773144052588002,
           "pitch": 0.8807724228245437,
           "rotation": 0,
-          "target": "35-passage---2---2f"
+          "target": "34-passage---2---2f"
         },
         {
           "yaw": 1.5834795254645355,
           "pitch": 0.5996948507439512,
           "rotation": 0,
-          "target": "33-passage---1---2f"
+          "target": "32-passage---1---2f"
         },
         {
           "yaw": 3.139170782927639,
           "pitch": 0.31796117988475103,
           "rotation": 0,
-          "target": "30-hallway---3---2f"
+          "target": "29-hallway---3---2f"
         }
       ],
       "infoHotspots": []
@@ -1351,7 +1351,7 @@ var APP_DATA = {
           "yaw": -0.0074893912014886155,
           "pitch": 0.6751771291440463,
           "rotation": 0,
-          "target": "43-wic-2---m---2f"
+          "target": "42-wic-2---m---2f"
         }
       ],
       "infoHotspots": []
@@ -1389,7 +1389,7 @@ var APP_DATA = {
           "yaw": -1.566863005793703,
           "pitch": 0.37664135764139317,
           "rotation": 0,
-          "target": "31-hallway---4---2f"
+          "target": "30-hallway---4---2f"
         },
         {
           "yaw": 0.3702086306900476,
@@ -1433,63 +1433,13 @@ var APP_DATA = {
           "yaw": 1.5495164277804863,
           "pitch": 0.4558773337113706,
           "rotation": 0,
-          "target": "31-hallway---4---2f"
+          "target": "30-hallway---4---2f"
         }
       ],
       "infoHotspots": []
     },
     {
-      "id": "29-hallway---1---2f",
-      "name": "Hallway - 1 - 2F",
-      "levels": [
-        {
-          "tileSize": 256,
-          "size": 256,
-          "fallbackOnly": true
-        },
-        {
-          "tileSize": 512,
-          "size": 512
-        },
-        {
-          "tileSize": 512,
-          "size": 1024
-        },
-        {
-          "tileSize": 512,
-          "size": 2048
-        }
-      ],
-      "faceSize": 2048,
-      "initialViewParameters": {
-        "yaw": -1.5237633846691967,
-        "pitch": -0.01577084790521255,
-        "fov": 1.547585362785068
-      },
-      "linkHotspots": [
-        {
-          "yaw": -1.3667747025807486,
-          "pitch": 0.45684544488193346,
-          "rotation": 0,
-          "target": "39-primary-bed---2---2f"
-        },
-        {
-          "yaw": -3.130458366133505,
-          "pitch": 0.9172082442455363,
-          "rotation": 0,
-          "target": "25-hallway---me---2f"
-        },
-        {
-          "yaw": 3.1325838642280104,
-          "pitch": 0.25444984539186244,
-          "rotation": 0,
-          "target": "30-hallway---3---2f"
-        }
-      ],
-      "infoHotspots": []
-    },
-    {
-      "id": "30-hallway---3---2f",
+      "id": "29-hallway---3---2f",
       "name": "Hallway - 3 - 2F",
       "levels": [
         {
@@ -1527,19 +1477,19 @@ var APP_DATA = {
           "yaw": 1.5781774696539106,
           "pitch": 0.7978518441519427,
           "rotation": 0,
-          "target": "34-powder---m---2f"
+          "target": "33-powder---m---2f"
         },
         {
           "yaw": 3.1113761689456236,
           "pitch": 0.8729797330127127,
           "rotation": 0,
-          "target": "31-hallway---4---2f"
+          "target": "30-hallway---4---2f"
         }
       ],
       "infoHotspots": []
     },
     {
-      "id": "31-hallway---4---2f",
+      "id": "30-hallway---4---2f",
       "name": "Hallway - 4 - 2F",
       "levels": [
         {
@@ -1571,7 +1521,7 @@ var APP_DATA = {
           "yaw": 0.0036787732459977462,
           "pitch": 0.9129393512576733,
           "rotation": 0,
-          "target": "30-hallway---3---2f"
+          "target": "29-hallway---3---2f"
         },
         {
           "yaw": 0.006571593275847221,
@@ -1595,7 +1545,7 @@ var APP_DATA = {
       "infoHotspots": []
     },
     {
-      "id": "32-laundry---m---2f",
+      "id": "31-laundry---m---2f",
       "name": "Laundry - M - 2F",
       "levels": [
         {
@@ -1627,13 +1577,13 @@ var APP_DATA = {
           "yaw": 0.012113011387061334,
           "pitch": 0.6358800991002536,
           "rotation": 0,
-          "target": "33-passage---1---2f"
+          "target": "32-passage---1---2f"
         }
       ],
       "infoHotspots": []
     },
     {
-      "id": "33-passage---1---2f",
+      "id": "32-passage---1---2f",
       "name": "Passage - 1 - 2F",
       "levels": [
         {
@@ -1665,13 +1615,13 @@ var APP_DATA = {
           "yaw": -3.1231944404361975,
           "pitch": 0.6706942918168952,
           "rotation": 0,
-          "target": "32-laundry---m---2f"
+          "target": "31-laundry---m---2f"
         },
         {
           "yaw": 1.617419146980076,
           "pitch": -0.171173698454961,
           "rotation": 0,
-          "target": "44-hallway---e---3f"
+          "target": "43-hallway---e---3f"
         },
         {
           "yaw": -1.5765114670402323,
@@ -1683,13 +1633,13 @@ var APP_DATA = {
           "yaw": -1.5354120308956283,
           "pitch": 1.046774420092575,
           "rotation": 0,
-          "target": "35-passage---2---2f"
+          "target": "34-passage---2---2f"
         }
       ],
       "infoHotspots": []
     },
     {
-      "id": "34-powder---m---2f",
+      "id": "33-powder---m---2f",
       "name": "Powder - M - 2F",
       "levels": [
         {
@@ -1721,13 +1671,13 @@ var APP_DATA = {
           "yaw": -1.6937516681151195,
           "pitch": 0.822651660866379,
           "rotation": 0,
-          "target": "30-hallway---3---2f"
+          "target": "29-hallway---3---2f"
         }
       ],
       "infoHotspots": []
     },
     {
-      "id": "35-passage---2---2f",
+      "id": "34-passage---2---2f",
       "name": "Passage - 2 - 2F",
       "levels": [
         {
@@ -1765,19 +1715,19 @@ var APP_DATA = {
           "yaw": 1.6206809248421008,
           "pitch": 1.0081208793151415,
           "rotation": 0,
-          "target": "33-passage---1---2f"
+          "target": "32-passage---1---2f"
         },
         {
           "yaw": 1.61773172507257,
           "pitch": -0.11565265234080258,
           "rotation": 0,
-          "target": "44-hallway---e---3f"
+          "target": "43-hallway---e---3f"
         }
       ],
       "infoHotspots": []
     },
     {
-      "id": "36-primary-bath---2---2f",
+      "id": "35-primary-bath---2---2f",
       "name": "Primary Bath - 2 - 2F",
       "levels": [
         {
@@ -1809,25 +1759,25 @@ var APP_DATA = {
           "yaw": 1.9401553752903435,
           "pitch": 0.7105167987259371,
           "rotation": 0,
-          "target": "37-primary-bath---3---2f"
+          "target": "36-primary-bath---3---2f"
         },
         {
           "yaw": -3.1375133582847177,
           "pitch": 1.1382522832078017,
           "rotation": 0,
-          "target": "38-primary-bath---m---2f"
+          "target": "37-primary-bath---m---2f"
         },
         {
           "yaw": -2.1351350274761796,
           "pitch": 0.36410731273284114,
           "rotation": 0,
-          "target": "39-primary-bed---2---2f"
+          "target": "38-primary-bed---2---2f"
         }
       ],
       "infoHotspots": []
     },
     {
-      "id": "37-primary-bath---3---2f",
+      "id": "36-primary-bath---3---2f",
       "name": "Primary Bath - 3 - 2F",
       "levels": [
         {
@@ -1859,31 +1809,31 @@ var APP_DATA = {
           "yaw": -1.5491912022758747,
           "pitch": 0.7449769364129768,
           "rotation": 0,
-          "target": "38-primary-bath---m---2f"
+          "target": "37-primary-bath---m---2f"
         },
         {
           "yaw": -1.101996777668262,
           "pitch": 0.6458504164716814,
           "rotation": 0,
-          "target": "36-primary-bath---2---2f"
+          "target": "35-primary-bath---2---2f"
         },
         {
           "yaw": -1.5663263901517546,
           "pitch": 0.28349123390416864,
           "rotation": 0,
-          "target": "40-primary-bed---m---2f"
+          "target": "39-primary-bed---m---2f"
         },
         {
           "yaw": 1.6544859963990595,
           "pitch": 0.8845690520384046,
           "rotation": 0,
-          "target": "41-primary-wic---m---2f"
+          "target": "40-primary-wic---m---2f"
         }
       ],
       "infoHotspots": []
     },
     {
-      "id": "38-primary-bath---m---2f",
+      "id": "37-primary-bath---m---2f",
       "name": "Primary Bath - M - 2F",
       "levels": [
         {
@@ -1915,25 +1865,25 @@ var APP_DATA = {
           "yaw": -1.5749563373355198,
           "pitch": 0.4182120342090698,
           "rotation": 0,
-          "target": "40-primary-bed---m---2f"
+          "target": "39-primary-bed---m---2f"
         },
         {
           "yaw": 0.33280262727940624,
           "pitch": 0.9199386331553043,
           "rotation": 0,
-          "target": "36-primary-bath---2---2f"
+          "target": "35-primary-bath---2---2f"
         },
         {
           "yaw": 1.5980265047914832,
           "pitch": 0.7343796787986161,
           "rotation": 0,
-          "target": "37-primary-bath---3---2f"
+          "target": "36-primary-bath---3---2f"
         }
       ],
       "infoHotspots": []
     },
     {
-      "id": "39-primary-bed---2---2f",
+      "id": "38-primary-bed---2---2f",
       "name": "Primary Bed - 2 - 2F",
       "levels": [
         {
@@ -1965,19 +1915,19 @@ var APP_DATA = {
           "yaw": 0.015331054444629899,
           "pitch": 0.7052188373940709,
           "rotation": 0,
-          "target": "40-primary-bed---m---2f"
+          "target": "39-primary-bed---m---2f"
         },
         {
           "yaw": 1.6732051728090935,
           "pitch": 0.4775769873784359,
           "rotation": 0,
-          "target": "29-hallway---1---2f"
+          "target": "57-hallway---1---2f"
         }
       ],
       "infoHotspots": []
     },
     {
-      "id": "40-primary-bed---m---2f",
+      "id": "39-primary-bed---m---2f",
       "name": "Primary Bed - M - 2F",
       "levels": [
         {
@@ -2009,31 +1959,31 @@ var APP_DATA = {
           "yaw": -2.9211318649116453,
           "pitch": 0.7326324043610963,
           "rotation": 0,
-          "target": "39-primary-bed---2---2f"
+          "target": "38-primary-bed---2---2f"
         },
         {
           "yaw": 2.2230628827044177,
           "pitch": 0.41076485670216734,
           "rotation": 0,
-          "target": "29-hallway---1---2f"
+          "target": "57-hallway---1---2f"
         },
         {
           "yaw": -0.8560625235836419,
           "pitch": 0.4397040330680717,
           "rotation": 0,
-          "target": "42-wic---1---2f"
+          "target": "41-wic---1---2f"
         },
         {
           "yaw": 1.5662664674953772,
           "pitch": 0.4248211944425506,
           "rotation": 0,
-          "target": "38-primary-bath---m---2f"
+          "target": "37-primary-bath---m---2f"
         }
       ],
       "infoHotspots": []
     },
     {
-      "id": "41-primary-wic---m---2f",
+      "id": "40-primary-wic---m---2f",
       "name": "Primary WIC - M - 2F",
       "levels": [
         {
@@ -2065,19 +2015,19 @@ var APP_DATA = {
           "yaw": -1.5778706496771733,
           "pitch": 0.7803941940730148,
           "rotation": 0,
-          "target": "37-primary-bath---3---2f"
+          "target": "36-primary-bath---3---2f"
         },
         {
           "yaw": -1.560759296004754,
           "pitch": 0.4398632101411959,
           "rotation": 0,
-          "target": "38-primary-bath---m---2f"
+          "target": "37-primary-bath---m---2f"
         }
       ],
       "infoHotspots": []
     },
     {
-      "id": "42-wic---1---2f",
+      "id": "41-wic---1---2f",
       "name": "WIC - 1 - 2F",
       "levels": [
         {
@@ -2109,13 +2059,13 @@ var APP_DATA = {
           "yaw": 2.21261157424593,
           "pitch": 0.324592416301936,
           "rotation": 0,
-          "target": "40-primary-bed---m---2f"
+          "target": "39-primary-bed---m---2f"
         }
       ],
       "infoHotspots": []
     },
     {
-      "id": "43-wic-2---m---2f",
+      "id": "42-wic-2---m---2f",
       "name": "WIC 2 - M - 2F",
       "levels": [
         {
@@ -2153,7 +2103,7 @@ var APP_DATA = {
       "infoHotspots": []
     },
     {
-      "id": "44-hallway---e---3f",
+      "id": "43-hallway---e---3f",
       "name": "Hallway - E - 3F",
       "levels": [
         {
@@ -2191,25 +2141,25 @@ var APP_DATA = {
           "yaw": 1.0220151592000413,
           "pitch": 0.966503311509431,
           "rotation": 0,
-          "target": "53-hallway---1---3f"
+          "target": "51-hallway---1---3f"
         },
         {
           "yaw": -3.11204530263128,
           "pitch": 0.7936621347038582,
           "rotation": 0,
-          "target": "54-hallway---2---3f"
+          "target": "52-hallway---2---3f"
         },
         {
           "yaw": -3.1295194178802035,
           "pitch": 0.3705740220100875,
           "rotation": 0,
-          "target": "55-hallway---3---3f"
+          "target": "53-hallway---3---3f"
         }
       ],
       "infoHotspots": []
     },
     {
-      "id": "45-balcony---m---3f",
+      "id": "44-balcony---m---3f",
       "name": "Balcony - M - 3F",
       "levels": [
         {
@@ -2241,13 +2191,13 @@ var APP_DATA = {
           "yaw": -2.0622589015339443,
           "pitch": 0.47492398371799993,
           "rotation": 0,
-          "target": "53-hallway---1---3f"
+          "target": "51-hallway---1---3f"
         }
       ],
       "infoHotspots": []
     },
     {
-      "id": "46-balcony-2---m---3f",
+      "id": "45-balcony-2---m---3f",
       "name": "Balcony 2 - M - 3F",
       "levels": [
         {
@@ -2279,13 +2229,13 @@ var APP_DATA = {
           "yaw": 1.6572574544535152,
           "pitch": 0.6651956447678717,
           "rotation": 0,
-          "target": "56-hallway---4---3f"
+          "target": "55-hallway---4---3f"
         }
       ],
       "infoHotspots": []
     },
     {
-      "id": "47-bath-3---m---3f",
+      "id": "46-bath-3---m---3f",
       "name": "Bath 3 - M - 3F",
       "levels": [
         {
@@ -2317,13 +2267,13 @@ var APP_DATA = {
           "yaw": -2.7973504199917762,
           "pitch": 0.5255037713800164,
           "rotation": 0,
-          "target": "49-bedroom-3---m---3f"
+          "target": "48-bedroom-3---m---3f"
         }
       ],
       "infoHotspots": []
     },
     {
-      "id": "48-bath-4---m---3f",
+      "id": "47-bath-4---m---3f",
       "name": "Bath 4 - M - 3F",
       "levels": [
         {
@@ -2355,13 +2305,13 @@ var APP_DATA = {
           "yaw": 0.03744315966338796,
           "pitch": 0.7922561820917515,
           "rotation": 0,
-          "target": "50-bedroom-4---2---3f"
+          "target": "49-bedroom-4---2---3f"
         }
       ],
       "infoHotspots": []
     },
     {
-      "id": "49-bedroom-3---m---3f",
+      "id": "48-bedroom-3---m---3f",
       "name": "Bedroom 3 - M - 3F",
       "levels": [
         {
@@ -2393,19 +2343,19 @@ var APP_DATA = {
           "yaw": -1.59794028106597,
           "pitch": 0.6083225254311984,
           "rotation": 0,
-          "target": "55-hallway---3---3f"
+          "target": "53-hallway---3---3f"
         },
         {
           "yaw": -0.10076149672570267,
           "pitch": 1.0032010921433177,
           "rotation": 0,
-          "target": "47-bath-3---m---3f"
+          "target": "46-bath-3---m---3f"
         }
       ],
       "infoHotspots": []
     },
     {
-      "id": "50-bedroom-4---2---3f",
+      "id": "49-bedroom-4---2---3f",
       "name": "Bedroom 4 - 2 - 3F",
       "levels": [
         {
@@ -2437,25 +2387,25 @@ var APP_DATA = {
           "yaw": 1.5958435083893008,
           "pitch": 0.7698877222378773,
           "rotation": 0,
-          "target": "54-hallway---2---3f"
+          "target": "52-hallway---2---3f"
         },
         {
           "yaw": 3.1193930597801884,
           "pitch": 0.8069454348123166,
           "rotation": 0,
-          "target": "48-bath-4---m---3f"
+          "target": "47-bath-4---m---3f"
         },
         {
           "yaw": -1.5086479862559443,
           "pitch": 0.6066462389776728,
           "rotation": 0,
-          "target": "51-bedroom-4---m---3f"
+          "target": "50-bedroom-4---m---3f"
         }
       ],
       "infoHotspots": []
     },
     {
-      "id": "51-bedroom-4---m---3f",
+      "id": "50-bedroom-4---m---3f",
       "name": "Bedroom 4 - M - 3F",
       "levels": [
         {
@@ -2487,57 +2437,19 @@ var APP_DATA = {
           "yaw": 1.581820661774132,
           "pitch": 0.6086106912875788,
           "rotation": 0,
-          "target": "50-bedroom-4---2---3f"
+          "target": "49-bedroom-4---2---3f"
         },
         {
           "yaw": 1.5663255029791898,
           "pitch": 0.3825674283123668,
           "rotation": 0,
-          "target": "54-hallway---2---3f"
+          "target": "52-hallway---2---3f"
         }
       ],
       "infoHotspots": []
     },
     {
-      "id": "52-gym---m---3f",
-      "name": "Gym - M - 3F",
-      "levels": [
-        {
-          "tileSize": 256,
-          "size": 256,
-          "fallbackOnly": true
-        },
-        {
-          "tileSize": 512,
-          "size": 512
-        },
-        {
-          "tileSize": 512,
-          "size": 1024
-        },
-        {
-          "tileSize": 512,
-          "size": 2048
-        }
-      ],
-      "faceSize": 2048,
-      "initialViewParameters": {
-        "yaw": 1.5669981388231466,
-        "pitch": -0.0037119918466359536,
-        "fov": 1.547585362785068
-      },
-      "linkHotspots": [
-        {
-          "yaw": -1.0744774522338538,
-          "pitch": 0.5286906983260771,
-          "rotation": 0,
-          "target": "56-hallway---4---3f"
-        }
-      ],
-      "infoHotspots": []
-    },
-    {
-      "id": "53-hallway---1---3f",
+      "id": "51-hallway---1---3f",
       "name": "Hallway - 1 - 3F",
       "levels": [
         {
@@ -2569,7 +2481,7 @@ var APP_DATA = {
           "yaw": -0.3451949551329836,
           "pitch": 0.4926019013843508,
           "rotation": 0,
-          "target": "57-media-room---m---3f"
+          "target": "54-media-room---m---3f"
         },
         {
           "yaw": 2.065228231436051,
@@ -2581,25 +2493,25 @@ var APP_DATA = {
           "yaw": -2.2172889931895448,
           "pitch": 0.9262110484783044,
           "rotation": 0,
-          "target": "44-hallway---e---3f"
+          "target": "43-hallway---e---3f"
         },
         {
           "yaw": -2.7082106882654173,
           "pitch": 0.5935180477812292,
           "rotation": 0,
-          "target": "54-hallway---2---3f"
+          "target": "52-hallway---2---3f"
         },
         {
           "yaw": 1.1216220492068167,
           "pitch": 0.5585610873566758,
           "rotation": 0,
-          "target": "45-balcony---m---3f"
+          "target": "44-balcony---m---3f"
         }
       ],
       "infoHotspots": []
     },
     {
-      "id": "54-hallway---2---3f",
+      "id": "52-hallway---2---3f",
       "name": "Hallway - 2 - 3F",
       "levels": [
         {
@@ -2631,37 +2543,37 @@ var APP_DATA = {
           "yaw": -0.13906317953020064,
           "pitch": 0.8119015847657352,
           "rotation": 0,
-          "target": "44-hallway---e---3f"
+          "target": "43-hallway---e---3f"
         },
         {
           "yaw": -1.5530524735968054,
           "pitch": 0.711077488824392,
           "rotation": 0,
-          "target": "50-bedroom-4---2---3f"
+          "target": "49-bedroom-4---2---3f"
         },
         {
           "yaw": -1.5623414217122775,
           "pitch": 0.36808527291767135,
           "rotation": 0,
-          "target": "51-bedroom-4---m---3f"
+          "target": "50-bedroom-4---m---3f"
         },
         {
           "yaw": -3.063049977776423,
           "pitch": 0.5960657223026029,
           "rotation": 0,
-          "target": "55-hallway---3---3f"
+          "target": "53-hallway---3---3f"
         },
         {
           "yaw": -3.112920845591873,
           "pitch": 0.29128788950869655,
           "rotation": 0,
-          "target": "56-hallway---4---3f"
+          "target": "55-hallway---4---3f"
         }
       ],
       "infoHotspots": []
     },
     {
-      "id": "55-hallway---3---3f",
+      "id": "53-hallway---3---3f",
       "name": "Hallway - 3 - 3F",
       "levels": [
         {
@@ -2693,87 +2605,31 @@ var APP_DATA = {
           "yaw": 0.013322696630002184,
           "pitch": 0.5937477872955021,
           "rotation": 0,
-          "target": "54-hallway---2---3f"
+          "target": "52-hallway---2---3f"
         },
         {
           "yaw": 0.013402000637302791,
           "pitch": 0.40236282044179994,
           "rotation": 0,
-          "target": "44-hallway---e---3f"
+          "target": "43-hallway---e---3f"
         },
         {
           "yaw": -3.1153758593457663,
           "pitch": 0.4428627018880622,
           "rotation": 0,
-          "target": "56-hallway---4---3f"
+          "target": "55-hallway---4---3f"
         },
         {
           "yaw": 1.6985711894432303,
           "pitch": 0.5659518160578951,
           "rotation": 0,
-          "target": "49-bedroom-3---m---3f"
+          "target": "48-bedroom-3---m---3f"
         }
       ],
       "infoHotspots": []
     },
     {
-      "id": "56-hallway---4---3f",
-      "name": "Hallway - 4 - 3F",
-      "levels": [
-        {
-          "tileSize": 256,
-          "size": 256,
-          "fallbackOnly": true
-        },
-        {
-          "tileSize": 512,
-          "size": 512
-        },
-        {
-          "tileSize": 512,
-          "size": 1024
-        },
-        {
-          "tileSize": 512,
-          "size": 2048
-        }
-      ],
-      "faceSize": 2048,
-      "initialViewParameters": {
-        "yaw": 0.9863990028216278,
-        "pitch": 0.2377072006202745,
-        "fov": 1.547585362785068
-      },
-      "linkHotspots": [
-        {
-          "yaw": 0.015649504270607295,
-          "pitch": 0.44812777674519033,
-          "rotation": 0,
-          "target": "55-hallway---3---3f"
-        },
-        {
-          "yaw": 0.0007607029581784275,
-          "pitch": 0.2705688617659945,
-          "rotation": 0,
-          "target": "54-hallway---2---3f"
-        },
-        {
-          "yaw": -1.6392526290851528,
-          "pitch": 0.6918049973356091,
-          "rotation": 0,
-          "target": "46-balcony-2---m---3f"
-        },
-        {
-          "yaw": 1.960566562505405,
-          "pitch": 0.555509542823156,
-          "rotation": 0,
-          "target": "52-gym---m---3f"
-        }
-      ],
-      "infoHotspots": []
-    },
-    {
-      "id": "57-media-room---m---3f",
+      "id": "54-media-room---m---3f",
       "name": "Media Room - M - 3F",
       "levels": [
         {
@@ -2805,13 +2661,157 @@ var APP_DATA = {
           "yaw": 2.782374771551625,
           "pitch": 0.5442459172626339,
           "rotation": 0,
-          "target": "53-hallway---1---3f"
+          "target": "51-hallway---1---3f"
         },
         {
           "yaw": 2.293129710763237,
           "pitch": 0.5624442664383018,
           "rotation": 0,
-          "target": "45-balcony---m---3f"
+          "target": "44-balcony---m---3f"
+        }
+      ],
+      "infoHotspots": []
+    },
+    {
+      "id": "55-hallway---4---3f",
+      "name": "Hallway - 4 - 3F",
+      "levels": [
+        {
+          "tileSize": 256,
+          "size": 256,
+          "fallbackOnly": true
+        },
+        {
+          "tileSize": 512,
+          "size": 512
+        },
+        {
+          "tileSize": 512,
+          "size": 1024
+        },
+        {
+          "tileSize": 512,
+          "size": 2048
+        }
+      ],
+      "faceSize": 2048,
+      "initialViewParameters": {
+        "yaw": 1.069425385837743,
+        "pitch": 0.41921347369729034,
+        "fov": 1.3926760049349705
+      },
+      "linkHotspots": [
+        {
+          "yaw": 0.011152694891649162,
+          "pitch": 0.4409446031124844,
+          "rotation": 0,
+          "target": "53-hallway---3---3f"
+        },
+        {
+          "yaw": 0.01295671842295576,
+          "pitch": 0.2842241987441305,
+          "rotation": 0,
+          "target": "52-hallway---2---3f"
+        },
+        {
+          "yaw": -1.6479948057101108,
+          "pitch": 0.7113844378416001,
+          "rotation": 0,
+          "target": "45-balcony-2---m---3f"
+        },
+        {
+          "yaw": 1.9441782363260929,
+          "pitch": 0.5462992092168424,
+          "rotation": 0,
+          "target": "56-gym---m---3f"
+        }
+      ],
+      "infoHotspots": []
+    },
+    {
+      "id": "56-gym---m---3f",
+      "name": "Gym - M - 3F",
+      "levels": [
+        {
+          "tileSize": 256,
+          "size": 256,
+          "fallbackOnly": true
+        },
+        {
+          "tileSize": 512,
+          "size": 512
+        },
+        {
+          "tileSize": 512,
+          "size": 1024
+        },
+        {
+          "tileSize": 512,
+          "size": 2048
+        }
+      ],
+      "faceSize": 2048,
+      "initialViewParameters": {
+        "yaw": 1.5766653774969335,
+        "pitch": -0.010219970429886871,
+        "fov": 1.3926760049349705
+      },
+      "linkHotspots": [
+        {
+          "yaw": -1.0709950520663476,
+          "pitch": 0.5412349362655249,
+          "rotation": 0,
+          "target": "55-hallway---4---3f"
+        }
+      ],
+      "infoHotspots": []
+    },
+    {
+      "id": "57-hallway---1---2f",
+      "name": "Hallway - 1 - 2F",
+      "levels": [
+        {
+          "tileSize": 256,
+          "size": 256,
+          "fallbackOnly": true
+        },
+        {
+          "tileSize": 512,
+          "size": 512
+        },
+        {
+          "tileSize": 512,
+          "size": 1024
+        },
+        {
+          "tileSize": 512,
+          "size": 2048
+        }
+      ],
+      "faceSize": 2048,
+      "initialViewParameters": {
+        "yaw": -1.581014678951517,
+        "pitch": 0.06335476569944731,
+        "fov": 1.3926760049349705
+      },
+      "linkHotspots": [
+        {
+          "yaw": -1.3734770402884422,
+          "pitch": 0.44871486117585313,
+          "rotation": 0,
+          "target": "38-primary-bed---2---2f"
+        },
+        {
+          "yaw": -3.1331247673994014,
+          "pitch": 0.9263912808304298,
+          "rotation": 0,
+          "target": "25-hallway---me---2f"
+        },
+        {
+          "yaw": 3.134862267604661,
+          "pitch": 0.25376657603482755,
+          "rotation": 0,
+          "target": "29-hallway---3---2f"
         }
       ],
       "infoHotspots": []
@@ -2824,5 +2824,5 @@ var APP_DATA = {
     "fullscreenButton": true,
     "viewControlButtons": false
   },
-  "version": "250929-1846"
+  "version": "250929-1938"
 };
